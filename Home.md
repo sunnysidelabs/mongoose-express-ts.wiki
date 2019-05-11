@@ -57,6 +57,7 @@ Status: Success Response | Code: 200
 }
 ```
 
+
 Status: Validation Error | Code: 401
 
 ```js
@@ -101,6 +102,7 @@ Status: Success Response | Code: 200
   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1Y2Q2ODMxZjFhY2I0ZjBiNjkxYzRlZjYiLCJpYXQiOjE1NTc1NzExOTEsImV4cCI6MTU1NzkzMTE5MX0.678z6gMvFPLkqjepxahfb_NochizvZbu5neaqUL5LvE"
 }
 ```
+
 
 Status: Validation Error | Code: 400
 
@@ -160,6 +162,7 @@ Status: Success Response | Code: 200
   "__v": 0
 }
 ```
+
 
 Status: Validation Error | Code: 401
 
