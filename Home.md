@@ -19,7 +19,7 @@
 
 - [Default](#default)
 
-  - [/](#1-/)
+  - [Test API](#1-test-api)
 
 ---
 
@@ -171,7 +171,7 @@ Status: Validation Error | Code: 401
 
 ## Default
 
-### 1. /
+### 1. Test API
 
 Test if the Base API is running.
 
