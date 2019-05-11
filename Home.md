@@ -253,6 +253,53 @@ Status: Validation Error | Code: 401
 }
 ```
 
+### 3. Get All Profiles
+
+Get all profiles.
+
+**_Endpoint:_**
+
+```bash
+Method: GET
+Type: RAW
+URL: http://localhost:5000/api/profile
+```
+
+**_Responses:_**
+
+Status: Success Response | Code: 200
+
+```js
+[
+  {
+    "_id": "5cd6476507e48607c355df5b",
+    "user": {
+      "_id": "5cd6474c07e48607c355df5a",
+      "email": "paulcham91@gmail.com",
+      "avatar": "//www.gravatar.com/avatar/3e81e650b21be1b3ce771dce1c0c9653?s=200&r=pg&d=mm"
+    },
+    "firstName": "Paul",
+    "lastName": "Cham",
+    "username": "pol.cham",
+    "date": "2019-05-11T03:54:13.600Z",
+    "__v": 0
+  },
+  {
+    "_id": "5cd6834d1acb4f0b691c4ef7",
+    "user": {
+      "_id": "5cd6831f1acb4f0b691c4ef6",
+      "email": "hello@email.com",
+      "avatar": "//www.gravatar.com/avatar/cb440f309ad5be39a03b7e7c0ba9d4d6?s=200&r=pg&d=mm"
+    },
+    "firstName": "John",
+    "lastName": "Doe",
+    "username": "john.doe",
+    "date": "2019-05-11T08:09:49.181Z",
+    "__v": 0
+  }
+]
+```
+
 ## Default
 
 ### 1. Test API
