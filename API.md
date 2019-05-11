@@ -47,7 +47,7 @@ URL: http://localhost:5000/api/auth
 
 Status: Success Response | Code: 200
 
-```js
+```json
 {
   "_id": "5cd6831f1acb4f0b691c4ef6",
   "email": "hello@email.com",
@@ -59,7 +59,7 @@ Status: Success Response | Code: 200
 
 Status: Validation Error | Code: 401
 
-```js
+```json
 {
   "msg": "Token is not valid"
 }
@@ -85,7 +85,7 @@ URL: http://localhost:5000/api/auth
 
 **_Body:_**
 
-```js
+```json
 {
 	"email": "hello@email.com",
 	"password": "password"
@@ -96,7 +96,7 @@ URL: http://localhost:5000/api/auth
 
 Status: Success Response | Code: 200
 
-```js
+```json
 {
   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1Y2Q2ODMxZjFhY2I0ZjBiNjkxYzRlZjYiLCJpYXQiOjE1NTc1NzExOTEsImV4cCI6MTU1NzkzMTE5MX0.678z6gMvFPLkqjepxahfb_NochizvZbu5neaqUL5LvE"
 }
@@ -104,7 +104,7 @@ Status: Success Response | Code: 200
 
 Status: Validation Error | Code: 400
 
-```js
+```json
 {
   "errors": [
     {
@@ -145,7 +145,7 @@ URL: http://localhost:5000/api/profile/me
 
 Status: Success Response | Code: 200
 
-```js
+```json
 {
   "_id": "5cd6834d1acb4f0b691c4ef7",
   "user": {
@@ -163,7 +163,7 @@ Status: Success Response | Code: 200
 
 Status: Validation Error | Code: 401
 
-```js
+```json
 {
   "msg": "Token is not valid"
 }
@@ -185,6 +185,6 @@ URL: /
 
 Status: Success Response | Code: 200
 
-```js
+```
 API Running
 ```
