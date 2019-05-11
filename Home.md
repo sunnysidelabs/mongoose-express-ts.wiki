@@ -85,14 +85,14 @@ URL: http://localhost:5000/api/auth
 
 | Key          | Value            | Description                               |
 | ------------ | ---------------- | ----------------------------------------- |
-| Content-Type | application/js | `content-type` must be `application/js` |
+| Content-Type | application/json | `content-type` must be `application/json` |
 
 **_Body:_**
 
 ```js
 {
-	"email": "hello@email.com",
-	"password": "password"
+  "email": "hello@email.com",
+  "password": "password"
 }
 ```
 
