@@ -370,7 +370,7 @@ Status: Success Response | Code: 200
 
 ```js
 { 
-  msg: 'User removed' 
+  "msg": "User removed"
 }
 ```
 
@@ -409,7 +409,7 @@ Status: Success Response | Code: 200
 
 ```js
 { 
-  token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1Y2Q2ODMxZjFhY2I0ZjBiNjkxYzRlZjYiLCJpYXQiOjE1NTc1NjIxNDMsImV4cCI6MTU1NzkyMjE0M30.BP7n27AVY9MKTz1ViHMJWOVqQGMktJmT8AJWrZuQoP0"
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1Y2Q2ODMxZjFhY2I0ZjBiNjkxYzRlZjYiLCJpYXQiOjE1NTc1NjIxNDMsImV4cCI6MTU1NzkyMjE0M30.BP7n27AVY9MKTz1ViHMJWOVqQGMktJmT8AJWrZuQoP0"
 }
 ```
 
@@ -417,7 +417,7 @@ Status: Validation Error | Code: 400
 
 ```js
 {
-  msg: 'User already exists'
+  "msg": "User already exists"
 }
 ```
 
