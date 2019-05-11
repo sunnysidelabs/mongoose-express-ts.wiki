@@ -47,7 +47,7 @@ URL: http://localhost:5000/api/auth
 
 Status: Success Response | Code: 200
 
-```json
+```js
 {
   "_id": "5cd6831f1acb4f0b691c4ef6",
   "email": "hello@email.com",
@@ -59,7 +59,7 @@ Status: Success Response | Code: 200
 
 Status: Validation Error | Code: 401
 
-```json
+```js
 {
   "msg": "Token is not valid"
 }
@@ -81,11 +81,11 @@ URL: http://localhost:5000/api/auth
 
 | Key          | Value            | Description                               |
 | ------------ | ---------------- | ----------------------------------------- |
-| Content-Type | application/json | `content-type` must be `application/json` |
+| Content-Type | application/js | `content-type` must be `application/js` |
 
 **_Body:_**
 
-```json
+```js
 {
 	"email": "hello@email.com",
 	"password": "password"
@@ -96,7 +96,7 @@ URL: http://localhost:5000/api/auth
 
 Status: Success Response | Code: 200
 
-```json
+```js
 {
   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1Y2Q2ODMxZjFhY2I0ZjBiNjkxYzRlZjYiLCJpYXQiOjE1NTc1NzExOTEsImV4cCI6MTU1NzkzMTE5MX0.678z6gMvFPLkqjepxahfb_NochizvZbu5neaqUL5LvE"
 }
@@ -104,7 +104,7 @@ Status: Success Response | Code: 200
 
 Status: Validation Error | Code: 400
 
-```json
+```js
 {
   "errors": [
     {
@@ -145,7 +145,7 @@ URL: http://localhost:5000/api/profile/me
 
 Status: Success Response | Code: 200
 
-```json
+```js
 {
   "_id": "5cd6834d1acb4f0b691c4ef7",
   "user": {
@@ -163,7 +163,7 @@ Status: Success Response | Code: 200
 
 Status: Validation Error | Code: 401
 
-```json
+```js
 {
   "msg": "Token is not valid"
 }
@@ -171,7 +171,7 @@ Status: Validation Error | Code: 401
 
 ## Default
 
-### /
+### 1. /
 
 Test if the Base API is running.
 
@@ -185,6 +185,6 @@ URL: /
 
 Status: Success Response | Code: 200
 
-```
+```js
 API Running
 ```
