@@ -11,7 +11,7 @@ This example comes with a complete REST API to handle Authentication and CRUD fe
 - [Profile](#profile)
 
   - [Get Current Profile](#1-get-current-profile)
-  - [Create/Update Profile](#2-create-update-profile)
+  - [Create Update Profile](#2-create-update-profile)
   - [Get All Profiles](#3-get-all-profiles)
   - [Get User's Profile](#4-get-users-profile)
   - [Delete Profile](#5-delete-profile)
@@ -175,7 +175,7 @@ Status: Validation Error | Code: 401
 }
 ```
 
-### 2. Create/Update Profile
+### 2. Create Update Profile
 
 Create or update the user's profile, must provide `x-auth-token` with the `token` generated on successful registration and login.
 
