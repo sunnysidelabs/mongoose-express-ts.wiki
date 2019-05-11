@@ -300,6 +300,52 @@ Status: Success Response | Code: 200
 ]
 ```
 
+### 4. Get User's Profile
+
+Get user's profile by their userId.
+
+**_Endpoint:_**
+
+```bash
+Method: GET
+Type: RAW
+URL: http://localhost:5000/api/profile/user/{{userId}}
+```
+
+**_Parameters:_**
+
+| Key | Value | Description |
+| --- | ------|-------------|
+| userId | 5cd6831f1acb4f0b691c4ef6 | userId must be a valid _id |
+
+**_Responses:_**
+
+Status: Success Response | Code: 200
+
+```js
+{
+  "_id": "5cd6834d1acb4f0b691c4ef7",
+  "user": {
+    "_id": "5cd6831f1acb4f0b691c4ef6",
+    "email": "hello@email.com",
+    "avatar": "//www.gravatar.com/avatar/cb440f309ad5be39a03b7e7c0ba9d4d6?s=200&r=pg&d=mm"
+  },
+  "firstName": "John",
+  "lastName": "Doe",
+  "username": "john.doe",
+  "date": "2019-05-11T08:09:49.181Z",
+  "__v": 0
+}
+```
+
+Status: Validation Error | Code: 400
+
+```js
+{
+  "msg": "Profile not found"
+}
+```
+
 ## Default
 
 ### 1. Test API
