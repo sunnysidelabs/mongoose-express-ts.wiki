@@ -346,6 +346,34 @@ Status: Validation Error | Code: 400
 }
 ```
 
+### 5. Delete Profile
+
+Delete current user and their corresponding profile, must provide `x-auth-token` with the `token` generated on successful registration and login.
+
+**_Endpoint:_**
+
+```bash
+Method: DELETE
+Type: RAW
+URL: http://localhost:5000/api/profile
+```
+
+**_Headers:_**
+
+| Key          | Value     | Description           |
+| ------------ | --------- | --------------------- |
+| x-auth-token | {{token}} | Provide valid `token` |
+
+**_Responses:_**
+
+Status: Success Response | Code: 200
+
+```js
+{ 
+  msg: 'User removed' 
+}
+```
+
 ## Default
 
 ### 1. Test API
