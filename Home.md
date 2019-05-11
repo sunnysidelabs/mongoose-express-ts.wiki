@@ -374,6 +374,53 @@ Status: Success Response | Code: 200
 }
 ```
 
+## Users
+
+### 1. Register User
+
+Register user given their email and password, returns the token upon successful registration.
+
+**_Endpoint:_**
+
+```bash
+Method: POST
+Type: RAW
+URL: http://localhost:5000/api/users
+```
+
+**_Headers:_**
+
+| Key          | Value     | Description           |
+| ------------ | --------- | --------------------- |
+| Content-Type | application/json | `content-type` must be `application/json` |
+
+**_Body:_**
+
+```js
+{
+  "email": "hello@email.com",
+  "password": "password"
+}
+```
+
+**_Responses:_**
+
+Status: Success Response | Code: 200
+
+```js
+{ 
+  token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1Y2Q2ODMxZjFhY2I0ZjBiNjkxYzRlZjYiLCJpYXQiOjE1NTc1NjIxNDMsImV4cCI6MTU1NzkyMjE0M30.BP7n27AVY9MKTz1ViHMJWOVqQGMktJmT8AJWrZuQoP0"
+}
+```
+
+Status: Validation Error | Code: 400
+
+```js
+{
+  msg: 'User already exists'
+}
+```
+
 ## Default
 
 ### 1. Test API
