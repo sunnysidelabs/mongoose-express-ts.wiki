@@ -316,7 +316,7 @@ URL: http://localhost:5000/api/profile/user/{{userId}}
 
 | Key | Value | Description |
 | --- | ------|-------------|
-| userId | 5cd6831f1acb4f0b691c4ef6 | userId must be a valid _id |
+| userId | 5cd6831f1acb4f0b691c4ef6 | userId must be a valid user._id |
 
 **_Responses:_**
 
