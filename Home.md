@@ -175,6 +175,84 @@ Status: Validation Error | Code: 401
 }
 ```
 
+### 2. Create/Update Profile
+
+Create or update the user's profile, must provide `x-auth-token` with the `token` generated on successful registration and login.
+
+**_Endpoint:_**
+
+```bash
+Method: POST
+Type: RAW
+URL: http://localhost:5000/api/profile
+```
+
+**_Headers:_**
+
+| Key          | Value     | Description           |
+| ------------ | --------- | --------------------- |
+| x-auth-token | {{token}} | Provide valid `token` |
+| Content-Type | application/json | `content-type` must be `application/json` |
+
+**_Body:_**
+
+```js
+{
+  "firstName": "John", 
+  "lastName": "Doe", 
+  "username": "john.doe"
+}
+```
+
+**_Responses:_**
+
+Status: Success Response | Code: 200
+
+```js
+{
+  "_id": "5cd6834d1acb4f0b691c4ef7",
+  "user": "5cd6831f1acb4f0b691c4ef6",
+  "firstName": "John",
+  "lastName": "Doe",
+  "username": "john.doe",
+  "date": "2019-05-11T08:09:49.181Z",
+  "__v": 0
+}
+```
+
+Status: Validation Error | Code: 400
+
+```js
+
+{
+  "errors": [
+    {
+      "location": "body",
+      "param": "firstName",
+      "msg": "First Name is required"
+    },
+    {
+      "location": "body",
+      "param": "lastName",
+      "msg": "Last Name is required"
+    },
+    {
+      "location": "body",
+      "param": "username",
+      "msg": "Username is required"
+    }
+  ]
+}
+```
+
+Status: Validation Error | Code: 401
+
+```js
+{
+  "msg": "Token is not valid"
+}
+```
+
 ## Default
 
 ### 1. Test API
