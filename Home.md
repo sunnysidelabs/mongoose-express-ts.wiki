@@ -1,4 +1,5 @@
 ![image](https://user-images.githubusercontent.com/10678997/57565876-01281b00-73f8-11e9-8d86-911faa4a6c0f.png)
+This example comes with a complete REST API to handle Authentication and CRUD features on Users and their corresponding Profile. You may view the complete Routes here.
 
 ## Routes
 
