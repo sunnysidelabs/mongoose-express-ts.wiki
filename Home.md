@@ -180,7 +180,7 @@ Test if the Base API is running.
 ```bash
 Method: GET
 Type: RAW
-URL: /
+URL: http://localhost:5000/
 ```
 
 Status: Success Response | Code: 200
