@@ -16,7 +16,7 @@ This example comes with a complete REST API to handle Authentication and CRUD fe
   - [Get User's Profile](#4-get-users-profile)
   - [Delete Profile](#5-delete-profile)
 
-- [Users](#users)
+- [User](#user)
 
   - [Register User](#1-register-user)
 
@@ -374,7 +374,7 @@ Status: Success Response | Code: 200
 }
 ```
 
-## Users
+## User
 
 ### 1. Register User
 
@@ -385,7 +385,7 @@ Register user given their email and password, returns the token upon successful 
 ```bash
 Method: POST
 Type: RAW
-URL: http://localhost:5000/api/users
+URL: http://localhost:5000/api/user
 ```
 
 **_Headers:_**
